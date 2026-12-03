@@ -27,7 +27,6 @@ All of them, with screenshots: **[Kaamchor-Solutions/demos](https://github.com/K
 | [Hospital control towers](https://github.com/Kaamchor-Solutions/hospital-control-tower-demos) | Healthcare |
 | [Hostel management](https://github.com/Kaamchor-Solutions/hostel-management-demo) | Education |
 | [PanchayatOS](https://github.com/Kaamchor-Solutions/panchayat-os-demo) | Local government |
-| [OSINT watch floor](https://github.com/Kaamchor-Solutions/osint-watch-floor-demo) | Public sector |
 
 ### Tools
 
